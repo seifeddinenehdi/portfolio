@@ -1,6 +1,9 @@
 import './App.css'
+import About from './components/About'
 import Certifications from './components/Certifications'
 import Projects from './components/Projects'
+import Experience from './components/Experience'
+import Contact from './components/Contact'
 
 function App() {
   return (
@@ -15,6 +18,7 @@ function App() {
         </p>
         <div className="buttons">
           <a href="#projects" className="btn primary">View Projects</a>
+          <a href="/resume.pdf" target="_blank" rel="noreferrer" className="btn">Resume</a>
           <a
             href="https://www.linkedin.com/in/seifeddinenehdim"
             target="_blank"
@@ -26,8 +30,11 @@ function App() {
         </div>
       </section>
 
+      <About />
       <Certifications />
       <Projects />
+      <Experience />
+      <Contact />
     </main>
   )
 }
