@@ -109,7 +109,7 @@ export const experience: Job[] = [
     role: 'Bookseller / Customer Service Associate',
     company: 'Barnes & Noble',
     location: 'Alexandria, VA',
-    dates: 'Jul 2026',
+    dates: 'Jul 2026-Dec 2026',
     points: [
       'Resolved transaction issues and customer inquiries in a fast-paced retail environment',
       'Managed receiving, inventory organization, and record accuracy',

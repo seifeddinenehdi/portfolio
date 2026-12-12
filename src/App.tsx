@@ -11,7 +11,7 @@ function App() {
       <section className="hero">
         <p className="hello">Hi, I'm</p>
         <h1>Seif Eddine Nehdi</h1>
-        <h2>IT Support & Network Security Technician</h2>
+        <h2>IT Professional · Networking · Security · Cloud</h2>
         <p className="certs">CCNA · Security+</p>
         <p className="tagline">
           I fix systems, secure networks, and build tools with Python and React.
