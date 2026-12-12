@@ -1,0 +1,102 @@
+.hero {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 12px;
+  padding: 0 10%;
+}
+
+.hello {
+  color: #04aed8;
+  font-size: 1.1rem;
+}
+
+h1 {
+  font-size: clamp(2.5rem, 8vw, 4.5rem);
+}
+
+h2 {
+  font-size: clamp(1.2rem, 3vw, 1.8rem);
+  color: #4b87db;
+  font-weight: 500;
+}
+
+.certs {
+  color: #a30707;
+  font-weight: 600;
+}
+
+.tagline {
+  max-width: 600px;
+}
+
+.buttons {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-top: 16px;
+}
+
+.btn {
+  padding: 12px 24px;
+  border: 2px solid #3c91c2;
+  border-radius: 8px;
+  color: #3c91c2;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.btn.primary {
+  background: #1897c9;
+  color: #e70909;
+}
+
+.btn:hover {
+  opacity: 0.85;
+}
+.projects {
+  min-height: 100vh;
+  padding: 80px 10%;
+}
+
+.certifications {
+  padding: 80px 10%;
+}
+
+.certifications h2 {
+  margin-bottom: 24px;
+  color: #e6edf3;
+}
+
+.cert-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 16px;
+}
+
+.cert-card {
+  background: #11263d;
+  border: 1px solid #1e3a5f;
+  border-radius: 12px;
+  padding: 20px;
+}
+
+.cert-card.earned {
+  border-color: #a3e635;
+}
+
+.cert-card h3 {
+  font-size: 1.2rem;
+  margin: 8px 0 4px;
+}
+
+.cert-status {
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.cert-date {
+  color: #94a3b8;
+  font-size: 0.9rem;
+}
