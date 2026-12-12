@@ -1,9 +1,9 @@
 import './App.css'
-import about from './components/About'
+import About from './components/About'
 import Certifications from './components/Certifications'
 import Projects from './components/Projects'
-import experience from './components/Experience'
-import contact from './components/Contact'
+import Experience from './components/Experience'
+import Contact from './components/Contact'
 
 function App() {
   return (
